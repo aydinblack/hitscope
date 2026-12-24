@@ -12,9 +12,9 @@ Mobil uygulamaların analytics eventlerini bilgisayarında canlı gösteren ücr
 
 | Bilgisayarın | Dosya |
 |---|---|
-| Mac, Apple Silicon (M serisi) | [HitScope-for-apps-1.8.3-arm64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.3/HitScope-for-apps-1.8.3-arm64.dmg) |
-| Mac, Intel | [HitScope-for-apps-1.8.3-x64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.3/HitScope-for-apps-1.8.3-x64.dmg) |
-| Windows, 64 bit | [HitScope-for-apps-1.8.3-x64.exe](https://github.com/aydinblack/hitscope/releases/download/v1.8.3/HitScope-for-apps-1.8.3-x64.exe) |
+| Mac, Apple Silicon (M serisi) | [HitScope-for-apps-1.8.4-arm64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.4/HitScope-for-apps-1.8.4-arm64.dmg) |
+| Mac, Intel | [HitScope-for-apps-1.8.4-x64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.4/HitScope-for-apps-1.8.4-x64.dmg) |
+| Windows, 64 bit | [HitScope-for-apps-1.8.4-x64.exe](https://github.com/aydinblack/hitscope/releases/download/v1.8.4/HitScope-for-apps-1.8.4-x64.exe) |
 
 Hangi Mac'in olduğunu bilmiyorsan: Apple menüsü → **Bu Mac Hakkında**. "Çip" yazıyorsa Apple Silicon, "İşlemci" yazıyorsa Intel. En az macOS 13 gerekir.
 
@@ -48,9 +48,9 @@ macOS yerel ağ izni sorarsa **İzin Ver** de; telefonun bilgisayara bu sayede u
 Mac: `shasum -a 256 dosya-adı` · Windows: `certutil -hashfile dosya-adı SHA256`
 
 ```
-bcc7f4e11ed3b8b5098ce0a8910971ba3db213aa13cabd79519d10b2219f8faa  HitScope-for-apps-1.8.3-arm64.dmg
-3091a4c39be8ac80b66376ed97f1bb02b7107071b37fe9c4baa9485c20ee9723  HitScope-for-apps-1.8.3-x64.dmg
-0c8d529145b829ae21c92e63b5a45b562b61827229b25491f79a39cbe83f93a4  HitScope-for-apps-1.8.3-x64.exe
+99775df3dd3113646d5955c9842b4b98e61b132611e809a6d94bcc6893c3cd76  HitScope-for-apps-1.8.4-arm64.dmg
+e3ceeb91918668f9ff7cc9d3d4a00f0d6ab8747fd03f6db4b1d90612c0220a69  HitScope-for-apps-1.8.4-x64.dmg
+1a488577ead5030001fbc60e27439bab1aec3afd9e908a9f82dcc484c09bd6e7  HitScope-for-apps-1.8.4-x64.exe
 ```
 
 ## Ne yapar
