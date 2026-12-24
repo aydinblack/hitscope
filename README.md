@@ -12,9 +12,9 @@ Mobil uygulamaların analytics eventlerini bilgisayarında canlı gösteren ücr
 
 | Bilgisayarın | Dosya |
 |---|---|
-| Mac, Apple Silicon (M serisi) | [HitScope-for-apps-1.8.4-arm64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.4/HitScope-for-apps-1.8.4-arm64.dmg) |
-| Mac, Intel | [HitScope-for-apps-1.8.4-x64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.4/HitScope-for-apps-1.8.4-x64.dmg) |
-| Windows, 64 bit | [HitScope-for-apps-1.8.4-x64.exe](https://github.com/aydinblack/hitscope/releases/download/v1.8.4/HitScope-for-apps-1.8.4-x64.exe) |
+| Mac, Apple Silicon (M serisi) | [HitScope-for-apps-1.8.5-arm64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.5/HitScope-for-apps-1.8.5-arm64.dmg) |
+| Mac, Intel | [HitScope-for-apps-1.8.5-x64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.5/HitScope-for-apps-1.8.5-x64.dmg) |
+| Windows, 64 bit | [HitScope-for-apps-1.8.5-x64.exe](https://github.com/aydinblack/hitscope/releases/download/v1.8.5/HitScope-for-apps-1.8.5-x64.exe) |
 
 Hangi Mac'in olduğunu bilmiyorsan: Apple menüsü → **Bu Mac Hakkında**. "Çip" yazıyorsa Apple Silicon, "İşlemci" yazıyorsa Intel. En az macOS 13 gerekir.
 
@@ -48,9 +48,9 @@ macOS yerel ağ izni sorarsa **İzin Ver** de; telefonun bilgisayara bu sayede u
 Mac: `shasum -a 256 dosya-adı` · Windows: `certutil -hashfile dosya-adı SHA256`
 
 ```
-99775df3dd3113646d5955c9842b4b98e61b132611e809a6d94bcc6893c3cd76  HitScope-for-apps-1.8.4-arm64.dmg
-e3ceeb91918668f9ff7cc9d3d4a00f0d6ab8747fd03f6db4b1d90612c0220a69  HitScope-for-apps-1.8.4-x64.dmg
-1a488577ead5030001fbc60e27439bab1aec3afd9e908a9f82dcc484c09bd6e7  HitScope-for-apps-1.8.4-x64.exe
+345f1eeb663632b0992c7b20ff6722b604b5800975e66e5d08a7f5df291ced7f  HitScope-for-apps-1.8.5-arm64.dmg
+503b865382ebe1e54b7e99813223072951b362e30f86466d7a5828599e713f35  HitScope-for-apps-1.8.5-x64.dmg
+4b07cfc8aaec5401a471997179ceadf9ee19e18946f71e31e5b92ff85d198cea  HitScope-for-apps-1.8.5-x64.exe
 ```
 
 ## Ne yapar
@@ -68,7 +68,7 @@ iPhone aynı Wi-Fi üzerinden, Android kabloyla, QR kodla kablosuz ya da emülat
 - Yakalanan veriler bilgisayarından çıkmaz. Hesap gerekmez, kullanım verisi toplanmaz.
 - Certificate pinning kullanan bağlantılar okunamaz. Android'de Firebase dışındaki platformlar için genelde uygulamanın debug sürümü gerekir.
 - Yalnızca test etme yetkin olan uygulamalarda kullan. İşin bitince telefondaki proxy'yi kapat ve sertifikayı kaldır.
-- HitScope; Google, Adjust, Meta veya TikTok ile bağlantılı değildir.
+- HitScope; Google, Adjust, Meta, TikTok veya diğer platformlarla bağlantılı değildir. Platform adları ve logoları sahiplerine aittir.
 
 Ücretsiz kullanılır; kopyalanıp satılamaz, yeniden dağıtılamaz: [LICENSE](LICENSE). Yeni sürümler: [LinkedIn](https://www.linkedin.com/in/aydinblack) · [aydinblack.com](https://aydinblack.com)
 
@@ -89,4 +89,4 @@ If macOS says the app is "damaged", run the `xattr` command above in Terminal. I
 
 **First launch on Windows.** If "Windows protected your PC" appears, choose **More info → Run anyway**.
 
-Captured data stays on your computer. Use HitScope only on apps you are authorised to test. Free to use; it may not be sold or redistributed.
+Captured data stays on your computer. Use HitScope only on apps you are authorised to test. Free to use; it may not be sold or redistributed. HitScope is not affiliated with the platforms it reads; their names and logos belong to their owners.
