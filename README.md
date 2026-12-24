@@ -12,9 +12,9 @@ Mobil uygulamaların analytics eventlerini bilgisayarında canlı gösteren ücr
 
 | Bilgisayarın | Dosya |
 |---|---|
-| Mac, Apple Silicon (M serisi) | [HitScope-for-apps-1.8.5-arm64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.5/HitScope-for-apps-1.8.5-arm64.dmg) |
-| Mac, Intel | [HitScope-for-apps-1.8.5-x64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.5/HitScope-for-apps-1.8.5-x64.dmg) |
-| Windows, 64 bit | [HitScope-for-apps-1.8.5-x64.exe](https://github.com/aydinblack/hitscope/releases/download/v1.8.5/HitScope-for-apps-1.8.5-x64.exe) |
+| Mac, Apple Silicon (M serisi) | [HitScope-for-apps-1.8.6-arm64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.6/HitScope-for-apps-1.8.6-arm64.dmg) |
+| Mac, Intel | [HitScope-for-apps-1.8.6-x64.dmg](https://github.com/aydinblack/hitscope/releases/download/v1.8.6/HitScope-for-apps-1.8.6-x64.dmg) |
+| Windows, 64 bit | [HitScope-for-apps-1.8.6-x64.exe](https://github.com/aydinblack/hitscope/releases/download/v1.8.6/HitScope-for-apps-1.8.6-x64.exe) |
 
 Hangi Mac'in olduğunu bilmiyorsan: Apple menüsü → **Bu Mac Hakkında**. "Çip" yazıyorsa Apple Silicon, "İşlemci" yazıyorsa Intel. En az macOS 13 gerekir.
 
@@ -48,9 +48,9 @@ macOS yerel ağ izni sorarsa **İzin Ver** de; telefonun bilgisayara bu sayede u
 Mac: `shasum -a 256 dosya-adı` · Windows: `certutil -hashfile dosya-adı SHA256`
 
 ```
-345f1eeb663632b0992c7b20ff6722b604b5800975e66e5d08a7f5df291ced7f  HitScope-for-apps-1.8.5-arm64.dmg
-503b865382ebe1e54b7e99813223072951b362e30f86466d7a5828599e713f35  HitScope-for-apps-1.8.5-x64.dmg
-4b07cfc8aaec5401a471997179ceadf9ee19e18946f71e31e5b92ff85d198cea  HitScope-for-apps-1.8.5-x64.exe
+e2b5b48c658720461ef8754de2a5110d52a607201f9f501852a6909899970d4e  HitScope-for-apps-1.8.6-arm64.dmg
+54eba61d09d9e0a37ffcdaa9e0a6fd27766c7a70eec994c53f1c6053df33b794  HitScope-for-apps-1.8.6-x64.dmg
+ddcd8c0289aeffe611fb3efca67488f7294aacee17f1b1d997fb639c49953f29  HitScope-for-apps-1.8.6-x64.exe
 ```
 
 ## Ne yapar
@@ -61,7 +61,7 @@ Mac: `shasum -a 256 dosya-adı` · Windows: `certutil -hashfile dosya-adı SHA25
 - Adjust token'larını event adına çevirir
 - Excel, CSV, Word ve JSON olarak dışa aktarır
 
-iPhone aynı Wi-Fi üzerinden, Android kabloyla, QR kodla kablosuz ya da emülatörle bağlanır. Adımları uygulama gösterir.
+iPhone aynı Wi-Fi üzerinden, Android kabloyla, QR kodla kablosuz ya da emülatörle bağlanır. Adımları uygulama gösterir; her sayfanın ne işe yaradığını içindeki **Rehber** sayfası anlatır.
 
 ## Bilmen gerekenler
 
